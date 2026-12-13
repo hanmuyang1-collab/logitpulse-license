@@ -1,6 +1,6 @@
 # LogitPulse License 1.1
 
-This is an open model license created by Han Muyang. Anyone can use it for their own models. The canonical text is in [LICENSE.md](LICENSE.md), and an identical copy is on Hugging Face: [Velandris/logitpulse-license](https://huggingface.co/Velandris/logitpulse-license).
+This is an open model license created by Han Muyang. Anyone can use it for their own models. The canonical text is in [LICENSE.md](LICENSE.md), and an identical copy is on Hugging Face: [Logitpulse/logitpulse-license](https://huggingface.co/Logitpulse/logitpulse-license).
 
 It succeeds the Velandris License 1.0. The 1.0 text is kept unchanged in [VELANDRIS-LICENSE-1.0.md](VELANDRIS-LICENSE-1.0.md) for works that were released under it.
 
@@ -33,7 +33,7 @@ It succeeds the Velandris License 1.0. The 1.0 text is kept unchanged in [VELAND
    ```yaml
    license: other
    license_name: logitpulse
-   license_link: https://huggingface.co/Velandris/logitpulse-license/blob/main/LICENSE.md
+   license_link: https://huggingface.co/Logitpulse/logitpulse-license/blob/main/LICENSE.md
    ```
 
 The territorial restriction does not apply to third-party components that come under their own licenses (for example Apache-2.0 base models).
